@@ -1,0 +1,5 @@
+oxford_pets
+attack type : pgd10
+alpha = : 1.2
+noise_sigma: 0.18
+Reading split from /data0/guanbb/dataset/oxford_pets/split_zhou_OxfordPets.json
